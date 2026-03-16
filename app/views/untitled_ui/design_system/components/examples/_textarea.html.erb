@@ -1,0 +1,49 @@
+<%= render "untitled_ui/design_system/shared/example_section", title: "Default" do %>
+  <div class="max-w-sm">
+    <%= render Ui::Textarea::Component.new(placeholder: "Enter a description...") %>
+  </div>
+<% end %>
+
+<%= render "untitled_ui/design_system/shared/code_block", code: 'render Ui::Textarea::Component.new(placeholder: "Enter a description...")' %>
+
+<%= render "untitled_ui/design_system/shared/example_section", title: "With Label & Hint" do %>
+  <div class="max-w-sm">
+    <%= render Ui::Textarea::Component.new(label: "Description", placeholder: "Enter a description...", hint: "Max 500 characters.") %>
+  </div>
+<% end %>
+
+<%= render "untitled_ui/design_system/shared/code_block", code: 'render Ui::Textarea::Component.new(label: "Description", placeholder: "Enter a description...", hint: "Max 500 characters.")' %>
+
+<%= render "untitled_ui/design_system/shared/example_section", title: "Required" do %>
+  <div class="max-w-sm">
+    <%= render Ui::Textarea::Component.new(label: "Bio", placeholder: "Tell us about yourself...", required: true) %>
+  </div>
+<% end %>
+
+<%= render "untitled_ui/design_system/shared/code_block", code: 'render Ui::Textarea::Component.new(label: "Bio", placeholder: "Tell us about yourself...", required: true)' %>
+
+<%= render "untitled_ui/design_system/shared/example_section", title: "Invalid" do %>
+  <div class="max-w-sm">
+    <%= render Ui::Textarea::Component.new(label: "Comments", placeholder: "Add your comments...", invalid: true, hint: "This field is required.") %>
+  </div>
+<% end %>
+
+<%= render "untitled_ui/design_system/shared/code_block", code: 'render Ui::Textarea::Component.new(label: "Comments", invalid: true, hint: "This field is required.")' %>
+
+<%= render "untitled_ui/design_system/shared/example_section", title: "Disabled" do %>
+  <div class="max-w-sm">
+    <%= render Ui::Textarea::Component.new(label: "Notes", placeholder: "Cannot edit this field", disabled: true) %>
+  </div>
+<% end %>
+
+<%= render "untitled_ui/design_system/shared/code_block", code: 'render Ui::Textarea::Component.new(label: "Notes", disabled: true)' %>
+
+<%= render "untitled_ui/design_system/shared/example_section", title: "Custom Rows" do %>
+  <div class="max-w-sm space-y-4">
+    <%= render Ui::Textarea::Component.new(label: "Short (2 rows)", placeholder: "Brief note...", rows: 2) %>
+    <%= render Ui::Textarea::Component.new(label: "Tall (8 rows)", placeholder: "Write a detailed description...", rows: 8) %>
+  </div>
+<% end %>
+
+<%= render "untitled_ui/design_system/shared/code_block", code: 'render Ui::Textarea::Component.new(label: "Short", rows: 2)
+render Ui::Textarea::Component.new(label: "Tall", rows: 8)' %>

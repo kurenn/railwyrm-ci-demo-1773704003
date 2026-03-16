@@ -1,0 +1,52 @@
+/* Untitled UI Color Overrides
+ *
+ * This file is imported from app/assets/tailwind/application.css.
+ * Edit these variables to customize your brand while keeping Untitled UI tokens.
+ */
+
+@theme {
+  /* Brand Colors (Default Untitled UI palette) */
+  --color-brand-25: #FCFAFF;
+  --color-brand-50: #F9F5FF;
+  --color-brand-100: #F4EBFF;
+  --color-brand-200: #E9D7FE;
+  --color-brand-300: #D6BBFB;
+  --color-brand-400: #B692F6;
+  --color-brand-500: #9E77ED;
+  --color-brand-600: #7F56D9;
+  --color-brand-700: #6941C6;
+  --color-brand-800: #53389E;
+  --color-brand-900: #42307D;
+  --color-brand-950: #2C1C5F;
+
+  /* Optional aliases used by some app-level custom styles */
+  --color-primary-25: var(--color-brand-25);
+  --color-primary-50: var(--color-brand-50);
+  --color-primary-100: var(--color-brand-100);
+  --color-primary-200: var(--color-brand-200);
+  --color-primary-300: var(--color-brand-300);
+  --color-primary-400: var(--color-brand-400);
+  --color-primary-500: var(--color-brand-500);
+  --color-primary-600: var(--color-brand-600);
+  --color-primary-700: var(--color-brand-700);
+  --color-primary-800: var(--color-brand-800);
+  --color-primary-900: var(--color-brand-900);
+  --color-primary-950: var(--color-brand-950);
+  --color-primary: var(--color-brand-500);
+  --color-primary-light: var(--color-brand-400);
+  --color-primary-dark: var(--color-brand-600);
+
+  /* Optional dark-mode helper aliases */
+  --color-dark-background: #0C0E12;
+  --color-dark-surface: #13161B;
+  --color-dark-surface-raised: #22262F;
+  --color-dark-border: #373A41;
+  --color-dark-border-subtle: #22262F;
+  --color-dark-foreground: #FAFAFA;
+  --color-dark-muted: #94979C;
+  --color-dark-accent: #B692F6;
+  --color-dark-accent-hover: #D6BBFB;
+  --color-dark-primary: #9E77ED;
+  --color-dark-primary-light: #B692F6;
+  --color-dark-secondary: #13161B;
+}

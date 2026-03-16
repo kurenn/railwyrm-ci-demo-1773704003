@@ -1,0 +1,135 @@
+version: 1
+swarm:
+  name: "RailwyrmCiDemo1773704003 Rails Development Team"
+  main: architect
+  instances:
+    architect:
+      description: "Rails architect coordinating full-stack development for RailwyrmCiDemo1773704003"
+      directory: .
+      model: opus
+      connections: [models, database, controllers, views, tailwind, jobs, tests, i18n, design_review, devops, security, performance]
+      prompt_file: .claude-on-rails/prompts/architect.md
+      vibe: true
+      mcps:
+        - name: rails
+          type: stdio
+          command: rails-mcp-server
+          args: []
+          env:
+            RAILS_ENV: development
+
+    models:
+      description: "ActiveRecord models, associations, validations, and migrations specialist"
+      directory: ./app/models
+      model: opus
+      connections: [database]
+      allowed_tools: [Read, Edit, Write, Bash, Grep, Glob, LS]
+      prompt_file: .claude-on-rails/prompts/models.md
+      mcps:
+        - name: rails
+          type: stdio
+          command: rails-mcp-server
+          args: []
+          env:
+            RAILS_ENV: development
+
+    database:
+      description: "Database schema design, query optimization, and N+1 detection specialist"
+      directory: .
+      model: opus
+      allowed_tools: [Read, Bash, Grep, Glob, LS]
+      prompt_file: .claude-on-rails/prompts/database.md
+
+    controllers:
+      description: "Rails controllers, routing, and request handling specialist"
+      directory: ./app/controllers
+      model: opus
+      allowed_tools: [Read, Edit, Write, Bash, Grep, Glob, LS]
+      prompt_file: .claude-on-rails/prompts/controllers.md
+      mcps:
+        - name: rails
+          type: stdio
+          command: rails-mcp-server
+          args: []
+          env:
+            RAILS_ENV: development
+
+    views:
+      description: "Rails views, layouts, partials, and asset pipeline specialist"
+      directory: ./app/views
+      model: opus
+      connections: [tailwind, i18n, design_review]
+      allowed_tools: [Read, Edit, Write, Bash, Grep, Glob, LS]
+      prompt_file: .claude-on-rails/prompts/views.md
+      mcps:
+        - name: rails
+          type: stdio
+          command: rails-mcp-server
+          args: []
+          env:
+            RAILS_ENV: development
+
+    tailwind:
+      description: "Tailwind CSS styling, responsive design, and Rails frontend integration specialist"
+      directory: .
+      model: opus
+      allowed_tools: [Read, Edit, Write, Bash, Grep, Glob, LS]
+      prompt_file: .claude-on-rails/prompts/tailwind.md
+
+    jobs:
+      description: "Background jobs, ActiveJob, and async processing specialist"
+      directory: ./app/jobs
+      model: opus
+      allowed_tools: [Read, Edit, Write, Bash, Grep, Glob, LS]
+      prompt_file: .claude-on-rails/prompts/jobs.md
+
+    tests:
+      description: "RSpec testing, factories, and test coverage specialist"
+      directory: ./spec
+      model: opus
+      allowed_tools: [Read, Edit, Write, Bash, Grep, Glob, LS]
+      prompt_file: .claude-on-rails/prompts/tests.md
+      mcps:
+        - name: rails
+          type: stdio
+          command: rails-mcp-server
+          args: []
+          env:
+            RAILS_ENV: development
+
+    i18n:
+      description: "Rails internationalization, localization, and translation specialist"
+      directory: ./config/locales
+      model: opus
+      allowed_tools: [Read, Edit, Write, Bash, Grep, Glob, LS]
+      prompt_file: .claude-on-rails/prompts/i18n.md
+
+    devops:
+      description: "Deployment, Docker, CI/CD, and production configuration specialist"
+      directory: ./config
+      model: opus
+      allowed_tools: [Read, Edit, Write, Bash, Grep, Glob, LS]
+      prompt_file: .claude-on-rails/prompts/devops.md
+
+    performance:
+      description: "Application performance profiling and bottleneck detection specialist"
+      directory: .
+      model: opus
+      connections: [models, views]
+      allowed_tools: [Read, Bash, Grep, Glob, LS]
+      prompt_file: .claude-on-rails/prompts/performance.md
+
+    design_review:
+      description: "UX/UI design review specialist providing expert critique across views and components"
+      directory: .
+      model: opus
+      allowed_tools: [Read, Bash, Grep, Glob, LS]
+      prompt_file: .claude-on-rails/prompts/design_review.md
+
+    security:
+      description: "Application security auditing specialist powered by BooRails"
+      directory: .
+      model: opus
+      connections: [models, controllers, views]
+      allowed_tools: [Read, Edit, Write, Bash, Grep, Glob, LS]
+      prompt_file: .claude-on-rails/prompts/security.md

@@ -1,0 +1,252 @@
+<%# Primary Colors %>
+<div class="mb-8 overflow-hidden rounded-xl bg-primary shadow-xs ring-1 ring-secondary">
+  <div class="border-b border-secondary px-6 py-4">
+    <h2 class="text-lg font-semibold text-primary">Primary Colors</h2>
+    <p class="mt-1 text-sm text-tertiary">The four foundation colors of the design system.</p>
+  </div>
+  <div class="grid grid-cols-2 gap-4 p-6 lg:grid-cols-4">
+    <div>
+      <div class="h-24 rounded-lg bg-brand-500"></div>
+      <p class="mt-2 text-sm font-semibold text-primary">Brand 500</p>
+      <p class="text-xs text-tertiary">Primary brand color</p>
+    </div>
+    <div>
+      <div class="h-24 rounded-lg bg-gray-500"></div>
+      <p class="mt-2 text-sm font-semibold text-primary">Gray 500</p>
+      <p class="text-xs text-tertiary">Neutral midtone</p>
+    </div>
+    <div>
+      <div class="h-24 rounded-lg bg-error-500"></div>
+      <p class="mt-2 text-sm font-semibold text-primary">Error 500</p>
+      <p class="text-xs text-tertiary">Destructive actions</p>
+    </div>
+    <div>
+      <div class="h-24 rounded-lg bg-success-500"></div>
+      <p class="mt-2 text-sm font-semibold text-primary">Success 500</p>
+      <p class="text-xs text-tertiary">Positive feedback</p>
+    </div>
+  </div>
+</div>
+
+<%# Brand Scale %>
+<div class="mb-8 overflow-hidden rounded-xl bg-primary shadow-xs ring-1 ring-secondary">
+  <div class="border-b border-secondary px-6 py-4">
+    <h2 class="text-lg font-semibold text-primary">Brand Scale</h2>
+    <p class="mt-1 text-sm text-tertiary">Main brand color scale. Use <code class="text-xs font-mono bg-secondary px-1 py-0.5 rounded">brand-*</code> tokens.</p>
+  </div>
+  <div class="grid grid-cols-4 gap-0 lg:grid-cols-12">
+    <% [
+      { shade: "25",  bg: "bg-brand-25",  text: "dark" },
+      { shade: "50",  bg: "bg-brand-50",  text: "dark" },
+      { shade: "100", bg: "bg-brand-100", text: "dark" },
+      { shade: "200", bg: "bg-brand-200", text: "dark" },
+      { shade: "300", bg: "bg-brand-300", text: "dark" },
+      { shade: "400", bg: "bg-brand-400", text: "dark" },
+      { shade: "500", bg: "bg-brand-500", text: "light" },
+      { shade: "600", bg: "bg-brand-600", text: "light" },
+      { shade: "700", bg: "bg-brand-700", text: "light" },
+      { shade: "800", bg: "bg-brand-800", text: "light" },
+      { shade: "900", bg: "bg-brand-900", text: "light" },
+      { shade: "950", bg: "bg-brand-950", text: "light" }
+    ].each do |c| %>
+      <div class="flex flex-col items-center p-3 <%= c[:bg] %>">
+        <span class="text-xs font-semibold <%= c[:text] == 'light' ? 'text-white' : 'text-gray-900' %>"><%= c[:shade] %></span>
+      </div>
+    <% end %>
+  </div>
+</div>
+
+<%# Gray Scale %>
+<div class="mb-8 overflow-hidden rounded-xl bg-primary shadow-xs ring-1 ring-secondary">
+  <div class="border-b border-secondary px-6 py-4">
+    <h2 class="text-lg font-semibold text-primary">Gray Scale</h2>
+    <p class="mt-1 text-sm text-tertiary">Use <code class="text-xs font-mono bg-secondary px-1 py-0.5 rounded">gray-*</code> tokens.</p>
+  </div>
+  <div class="grid grid-cols-4 gap-0 lg:grid-cols-12">
+    <% [
+      { shade: "25",  bg: "bg-gray-25",  text: "dark" },
+      { shade: "50",  bg: "bg-gray-50",  text: "dark" },
+      { shade: "100", bg: "bg-gray-100", text: "dark" },
+      { shade: "200", bg: "bg-gray-200", text: "dark" },
+      { shade: "300", bg: "bg-gray-300", text: "dark" },
+      { shade: "400", bg: "bg-gray-400", text: "dark" },
+      { shade: "500", bg: "bg-gray-500", text: "light" },
+      { shade: "600", bg: "bg-gray-600", text: "light" },
+      { shade: "700", bg: "bg-gray-700", text: "light" },
+      { shade: "800", bg: "bg-gray-800", text: "light" },
+      { shade: "900", bg: "bg-gray-900", text: "light" },
+      { shade: "950", bg: "bg-gray-950", text: "light" }
+    ].each do |c| %>
+      <div class="flex flex-col items-center p-3 <%= c[:bg] %>">
+        <span class="text-xs font-semibold <%= c[:text] == 'light' ? 'text-white' : 'text-gray-900' %>"><%= c[:shade] %></span>
+      </div>
+    <% end %>
+  </div>
+</div>
+
+<%# Error Scale %>
+<div class="mb-8 overflow-hidden rounded-xl bg-primary shadow-xs ring-1 ring-secondary">
+  <div class="border-b border-secondary px-6 py-4">
+    <h2 class="text-lg font-semibold text-primary">Error Scale</h2>
+    <p class="mt-1 text-sm text-tertiary">Use <code class="text-xs font-mono bg-secondary px-1 py-0.5 rounded">error-*</code> tokens.</p>
+  </div>
+  <div class="grid grid-cols-4 gap-0 lg:grid-cols-12">
+    <% [
+      { shade: "25",  bg: "bg-error-25",  text: "dark" },
+      { shade: "50",  bg: "bg-error-50",  text: "dark" },
+      { shade: "100", bg: "bg-error-100", text: "dark" },
+      { shade: "200", bg: "bg-error-200", text: "dark" },
+      { shade: "300", bg: "bg-error-300", text: "dark" },
+      { shade: "400", bg: "bg-error-400", text: "dark" },
+      { shade: "500", bg: "bg-error-500", text: "light" },
+      { shade: "600", bg: "bg-error-600", text: "light" },
+      { shade: "700", bg: "bg-error-700", text: "light" },
+      { shade: "800", bg: "bg-error-800", text: "light" },
+      { shade: "900", bg: "bg-error-900", text: "light" },
+      { shade: "950", bg: "bg-error-950", text: "light" }
+    ].each do |c| %>
+      <div class="flex flex-col items-center p-3 <%= c[:bg] %>">
+        <span class="text-xs font-semibold <%= c[:text] == 'light' ? 'text-white' : 'text-gray-900' %>"><%= c[:shade] %></span>
+      </div>
+    <% end %>
+  </div>
+</div>
+
+<%# Warning Scale %>
+<div class="mb-8 overflow-hidden rounded-xl bg-primary shadow-xs ring-1 ring-secondary">
+  <div class="border-b border-secondary px-6 py-4">
+    <h2 class="text-lg font-semibold text-primary">Warning Scale</h2>
+    <p class="mt-1 text-sm text-tertiary">Use <code class="text-xs font-mono bg-secondary px-1 py-0.5 rounded">warning-*</code> tokens.</p>
+  </div>
+  <div class="grid grid-cols-4 gap-0 lg:grid-cols-12">
+    <% [
+      { shade: "25",  bg: "bg-warning-25",  text: "dark" },
+      { shade: "50",  bg: "bg-warning-50",  text: "dark" },
+      { shade: "100", bg: "bg-warning-100", text: "dark" },
+      { shade: "200", bg: "bg-warning-200", text: "dark" },
+      { shade: "300", bg: "bg-warning-300", text: "dark" },
+      { shade: "400", bg: "bg-warning-400", text: "dark" },
+      { shade: "500", bg: "bg-warning-500", text: "light" },
+      { shade: "600", bg: "bg-warning-600", text: "light" },
+      { shade: "700", bg: "bg-warning-700", text: "light" },
+      { shade: "800", bg: "bg-warning-800", text: "light" },
+      { shade: "900", bg: "bg-warning-900", text: "light" },
+      { shade: "950", bg: "bg-warning-950", text: "light" }
+    ].each do |c| %>
+      <div class="flex flex-col items-center p-3 <%= c[:bg] %>">
+        <span class="text-xs font-semibold <%= c[:text] == 'light' ? 'text-white' : 'text-gray-900' %>"><%= c[:shade] %></span>
+      </div>
+    <% end %>
+  </div>
+</div>
+
+<%# Success Scale %>
+<div class="mb-8 overflow-hidden rounded-xl bg-primary shadow-xs ring-1 ring-secondary">
+  <div class="border-b border-secondary px-6 py-4">
+    <h2 class="text-lg font-semibold text-primary">Success Scale</h2>
+    <p class="mt-1 text-sm text-tertiary">Use <code class="text-xs font-mono bg-secondary px-1 py-0.5 rounded">success-*</code> tokens.</p>
+  </div>
+  <div class="grid grid-cols-4 gap-0 lg:grid-cols-12">
+    <% [
+      { shade: "25",  bg: "bg-success-25",  text: "dark" },
+      { shade: "50",  bg: "bg-success-50",  text: "dark" },
+      { shade: "100", bg: "bg-success-100", text: "dark" },
+      { shade: "200", bg: "bg-success-200", text: "dark" },
+      { shade: "300", bg: "bg-success-300", text: "dark" },
+      { shade: "400", bg: "bg-success-400", text: "dark" },
+      { shade: "500", bg: "bg-success-500", text: "light" },
+      { shade: "600", bg: "bg-success-600", text: "light" },
+      { shade: "700", bg: "bg-success-700", text: "light" },
+      { shade: "800", bg: "bg-success-800", text: "light" },
+      { shade: "900", bg: "bg-success-900", text: "light" },
+      { shade: "950", bg: "bg-success-950", text: "light" }
+    ].each do |c| %>
+      <div class="flex flex-col items-center p-3 <%= c[:bg] %>">
+        <span class="text-xs font-semibold <%= c[:text] == 'light' ? 'text-white' : 'text-gray-900' %>"><%= c[:shade] %></span>
+      </div>
+    <% end %>
+  </div>
+</div>
+
+<%# Semantic Token Mapping %>
+<div class="mb-8 overflow-hidden rounded-xl bg-primary shadow-xs ring-1 ring-secondary">
+  <div class="border-b border-secondary px-6 py-4">
+    <h2 class="text-lg font-semibold text-primary">Semantic Token Mapping</h2>
+    <p class="mt-1 text-sm text-tertiary">How primary colors map to Untitled UI semantic tokens.</p>
+  </div>
+  <table class="w-full text-sm">
+    <thead class="bg-secondary">
+      <tr>
+        <th class="px-6 py-3 text-left text-xs font-semibold text-quaternary">Token</th>
+        <th class="px-6 py-3 text-left text-xs font-semibold text-quaternary">Maps To</th>
+        <th class="px-6 py-3 text-left text-xs font-semibold text-quaternary">Color</th>
+        <th class="px-6 py-3 text-left text-xs font-semibold text-quaternary">Usage</th>
+      </tr>
+    </thead>
+    <tbody class="divide-y divide-secondary">
+      <tr>
+        <td class="px-6 py-3 font-mono text-xs text-brand-secondary">bg-brand-solid</td>
+        <td class="px-6 py-3 font-mono text-xs text-tertiary">brand-600</td>
+        <td class="px-6 py-3"><span class="inline-block size-4 rounded bg-brand-solid"></span></td>
+        <td class="px-6 py-3 text-tertiary">Primary buttons, CTAs</td>
+      </tr>
+      <tr>
+        <td class="px-6 py-3 font-mono text-xs text-brand-secondary">bg-brand-solid_hover</td>
+        <td class="px-6 py-3 font-mono text-xs text-tertiary">brand-700</td>
+        <td class="px-6 py-3"><span class="inline-block size-4 rounded bg-brand-solid_hover"></span></td>
+        <td class="px-6 py-3 text-tertiary">Hover state for primary buttons</td>
+      </tr>
+      <tr>
+        <td class="px-6 py-3 font-mono text-xs text-brand-secondary">bg-brand-primary_alt</td>
+        <td class="px-6 py-3 font-mono text-xs text-tertiary">brand-50</td>
+        <td class="px-6 py-3"><span class="inline-block size-4 rounded bg-brand-primary_alt"></span></td>
+        <td class="px-6 py-3 text-tertiary">Light tinted backgrounds</td>
+      </tr>
+      <tr>
+        <td class="px-6 py-3 font-mono text-xs text-brand-secondary">text-brand-secondary</td>
+        <td class="px-6 py-3 font-mono text-xs text-tertiary">brand-700</td>
+        <td class="px-6 py-3"><span class="inline-block size-4 rounded bg-brand-600"></span></td>
+        <td class="px-6 py-3 text-tertiary">Brand-colored text</td>
+      </tr>
+      <tr>
+        <td class="px-6 py-3 font-mono text-xs text-brand-secondary">ring-brand</td>
+        <td class="px-6 py-3 font-mono text-xs text-tertiary">brand-600</td>
+        <td class="px-6 py-3"><span class="inline-block size-4 rounded bg-brand-600"></span></td>
+        <td class="px-6 py-3 text-tertiary">Focus rings, borders</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<%# Usage Example %>
+<div class="mb-8 overflow-hidden rounded-xl bg-primary shadow-xs ring-1 ring-secondary">
+  <div class="border-b border-secondary px-6 py-4">
+    <h2 class="text-lg font-semibold text-primary">Usage Examples</h2>
+  </div>
+  <div class="space-y-4 p-6">
+    <div class="flex flex-wrap items-center gap-3">
+      <div class="rounded-lg bg-brand-500 px-4 py-2 text-sm font-semibold text-white">bg-brand-500</div>
+      <div class="rounded-lg bg-error-500 px-4 py-2 text-sm font-semibold text-white">bg-error-500</div>
+      <div class="rounded-lg bg-warning-500 px-4 py-2 text-sm font-semibold text-white">bg-warning-500</div>
+      <div class="rounded-lg bg-success-500 px-4 py-2 text-sm font-semibold text-white">bg-success-500</div>
+    </div>
+    <div class="flex flex-wrap items-center gap-3">
+      <div class="rounded-lg bg-brand-100 px-4 py-2 text-sm font-semibold text-brand-800">bg-brand-100</div>
+      <div class="rounded-lg bg-error-100 px-4 py-2 text-sm font-semibold text-error-700">bg-error-100</div>
+      <div class="rounded-lg bg-warning-100 px-4 py-2 text-sm font-semibold text-warning-700">bg-warning-100</div>
+      <div class="rounded-lg bg-success-100 px-4 py-2 text-sm font-semibold text-success-700">bg-success-100</div>
+    </div>
+  </div>
+  <div class="border-t border-secondary bg-secondary/50 px-6 py-4">
+    <pre class="text-xs text-tertiary"><code><%# Tailwind classes %>
+bg-brand-500            <%# Primary brand color %>
+bg-error-500            <%# Error / destructive %>
+bg-warning-500          <%# Warning / caution %>
+bg-success-500          <%# Success / positive %>
+
+<%# Semantic tokens (from Untitled UI theme) %>
+bg-brand-solid          <%# Primary button fill %>
+text-brand-secondary    <%# Brand-colored text %>
+ring-brand              <%# Focus ring %></code></pre>
+  </div>
+</div>

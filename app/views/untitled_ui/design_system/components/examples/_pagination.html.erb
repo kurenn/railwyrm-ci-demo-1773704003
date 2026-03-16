@@ -1,0 +1,76 @@
+<%= render "untitled_ui/design_system/shared/example_section", title: "Page Default" do %>
+  <%= render Ui::Pagination::Component.new(
+    type: :page_default,
+    current_page: 3,
+    total_pages: 10,
+    page_url: ->(p) { "?page=#{p}" }
+  ) %>
+<% end %>
+
+<%= render "untitled_ui/design_system/shared/code_block", code: 'render Ui::Pagination::Component.new(
+  type: :page_default,
+  current_page: @page,
+  total_pages: @total_pages,
+  page_url: ->(p) { items_path(page: p) }
+)' %>
+
+<%= render "untitled_ui/design_system/shared/example_section", title: "Page Default (Rounded)" do %>
+  <%= render Ui::Pagination::Component.new(
+    type: :page_default,
+    current_page: 5,
+    total_pages: 10,
+    rounded: true,
+    page_url: ->(p) { "?page=#{p}" }
+  ) %>
+<% end %>
+
+<%= render "untitled_ui/design_system/shared/code_block", code: 'render Ui::Pagination::Component.new(
+  type: :page_default,
+  current_page: 5,
+  total_pages: 10,
+  rounded: true
+)' %>
+
+<%= render "untitled_ui/design_system/shared/example_section", title: "Page Minimal (Center)" do %>
+  <%= render Ui::Pagination::Component.new(
+    type: :page_minimal,
+    current_page: 3,
+    total_pages: 10,
+    page_url: ->(p) { "?page=#{p}" }
+  ) %>
+<% end %>
+
+<%= render "untitled_ui/design_system/shared/code_block", code: 'render Ui::Pagination::Component.new(
+  type: :page_minimal,
+  current_page: 3,
+  total_pages: 10
+)' %>
+
+<%= render "untitled_ui/design_system/shared/example_section", title: "Card Default" do %>
+  <%= render Ui::Pagination::Component.new(
+    type: :card_default,
+    current_page: 3,
+    total_pages: 10,
+    page_url: ->(p) { "?page=#{p}" }
+  ) %>
+<% end %>
+
+<%= render "untitled_ui/design_system/shared/code_block", code: 'render Ui::Pagination::Component.new(type: :card_default, current_page: 3, total_pages: 10)' %>
+
+<%= render "untitled_ui/design_system/shared/example_section", title: "Card Minimal (Center Aligned)" do %>
+  <%= render Ui::Pagination::Component.new(
+    type: :card_minimal,
+    current_page: 3,
+    total_pages: 10,
+    align: :center,
+    page_url: ->(p) { "?page=#{p}" }
+  ) %>
+<% end %>
+
+<%= render "untitled_ui/design_system/shared/code_block", code: 'render Ui::Pagination::Component.new(
+  type: :card_minimal,
+  current_page: 3,
+  total_pages: 10,
+  align: :center
+)' %>
+

@@ -1,0 +1,34 @@
+<%= render "untitled_ui/design_system/shared/example_section", title: "Radio Group" do %>
+  <div class="space-y-3">
+    <%= render Ui::RadioButton::Component.new(name: "plan", value: "basic", label: "Basic", hint: "Free forever", checked: true) %>
+    <%= render Ui::RadioButton::Component.new(name: "plan", value: "pro", label: "Pro", hint: "$9/month") %>
+    <%= render Ui::RadioButton::Component.new(name: "plan", value: "enterprise", label: "Enterprise", hint: "Custom pricing") %>
+  </div>
+<% end %>
+
+<%= render "untitled_ui/design_system/shared/code_block", code: 'render Ui::RadioButton::Component.new(name: "plan", value: "basic", label: "Basic", hint: "Free forever", checked: true)
+render Ui::RadioButton::Component.new(name: "plan", value: "pro", label: "Pro", hint: "$9/month")
+render Ui::RadioButton::Component.new(name: "plan", value: "enterprise", label: "Enterprise", hint: "Custom pricing")' %>
+
+<%= render "untitled_ui/design_system/shared/example_section", title: "Sizes" do %>
+  <div class="space-y-3">
+    <%= render Ui::RadioButton::Component.new(size: :sm, name: "size_demo", value: "sm", label: "Small radio", checked: true) %>
+    <%= render Ui::RadioButton::Component.new(size: :md, name: "size_demo_md", value: "md", label: "Medium radio", checked: true) %>
+  </div>
+<% end %>
+
+<%= render "untitled_ui/design_system/shared/code_block", code: 'render Ui::RadioButton::Component.new(size: :sm, name: "group", label: "Small")
+render Ui::RadioButton::Component.new(size: :md, name: "group", label: "Medium")' %>
+
+<%= render "untitled_ui/design_system/shared/example_section", title: "States" do %>
+  <div class="space-y-3">
+    <%= render Ui::RadioButton::Component.new(name: "states_unchecked", label: "Unchecked") %>
+    <%= render Ui::RadioButton::Component.new(name: "states_checked", label: "Checked", checked: true) %>
+    <%= render Ui::RadioButton::Component.new(name: "states_disabled", label: "Disabled", disabled: true) %>
+    <%= render Ui::RadioButton::Component.new(name: "states_disabled_checked", label: "Disabled checked", checked: true, disabled: true) %>
+  </div>
+<% end %>
+
+<%= render "untitled_ui/design_system/shared/code_block", code: 'render Ui::RadioButton::Component.new(name: "group", label: "Unchecked")
+render Ui::RadioButton::Component.new(name: "group", label: "Checked", checked: true)
+render Ui::RadioButton::Component.new(name: "group", label: "Disabled", disabled: true)' %>
